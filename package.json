@@ -1,0 +1,13 @@
+{
+  "name": "what-im-doing",
+  "private": true,
+  "type": "module",
+  "description": "Catalog of publications with generated folder indexes",
+  "scripts": {
+    "indices": "node scripts/gerar-indices.mjs",
+    "indices:check": "node scripts/gerar-indices.mjs --check"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
