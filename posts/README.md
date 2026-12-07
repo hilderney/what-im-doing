@@ -7,7 +7,6 @@
 | Data | Título | Projeto | Canais |
 | --- | --- | --- | --- |
 | 2026-12-04 | [O melhor do TI sempre foi a comunidade.](./2026-12-04-melhor-do-ti-foi-a-comunidade.md) |  | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7534641624342241281/) |
-| 2026-12-03 | [Exemplo de post — não é uma publicação real (exemplo)](./2026-12-03-exemplo-post.md) | exemplo | [LinkedIn](https://example.com/linkedin), [Instagram](https://example.com/instagram) |
 | 2026-12-02 | [Aí mais um detalhe que passa desapercebido nas "Soft Skills"... em aspas porque eu considero talvez a Habilidade mais dura que alguém pode ter.](./2026-12-02-soft-skills-regua-moral-etica.md) |  | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7533863759350607873/) |
 | 2026-11-30 | [Repost](./2026-11-30-repost-wordpress-wp-rocket.md) |  | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7533250132138643457/) |
 | 2026-11-30 | [Mais uma melhoria por aqui. Na verdade, várias 🤣. Mas, como quase tudo nesse projeto, são mudanças pequenas.](./2026-11-30-mais-uma-melhoria-por-aqui.md) |  | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7533183598951305216/) |

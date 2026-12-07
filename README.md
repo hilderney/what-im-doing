@@ -15,8 +15,6 @@ Este repositório não substitui os canais. Ele só organiza o que foi publicado
 
 Cada pasta tem um `README.md` gerado pelo script. Não edite esses índices à mão.
 
-Os arquivos `_exemplo-` não existem neste repo: os exemplos usam o nome normal `YYYY-MM-DD-exemplo-….md` e o campo `exemplo: true`. O script os inclui no índice com o rótulo `(exemplo)`. Apague ou troque esses quatro arquivos quando as publicações reais chegarem.
-
 ## Nome dos arquivos
 
 ```
@@ -52,7 +50,6 @@ links:
 | `projeto` | não | Projeto, produto ou publicação à qual a peça se liga; pode ficar vazio |
 | `data` | sim | Data `YYYY-MM-DD` |
 | `links` | não | Mapa de URLs por canal; chaves vazias são permitidas |
-| `exemplo` | não | `true` marca o arquivo como exemplo; o índice acrescenta `(exemplo)` |
 
 Canais previstos em `links`: `linkedin`, `medium`, `instagram`, `github`, `a-nevasca`, `site`. Só os que tiverem URL entram na coluna Canais do índice.
 

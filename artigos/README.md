@@ -6,5 +6,4 @@
 
 | Data | Título | Projeto | Canais |
 | --- | --- | --- | --- |
-| 2026-12-01 | [Exemplo de artigo — não é uma publicação real (exemplo)](./2026-12-01-exemplo-artigo.md) | exemplo | — |
 | 2026-11-04 | [Um Alien, o Pão e a Inteligência Artificial.](./2026-11-04-um-alien-o-pao-e-a-ia.md) |  | — |

@@ -200,7 +200,6 @@ function readPublications(folder) {
       projeto: String(data.projeto).trim(),
       data: String(data.data).trim(),
       links: data.links && typeof data.links === 'object' ? data.links : {},
-      exemplo: data.exemplo === true,
     });
   }
 
@@ -229,7 +228,7 @@ function renderIndex(folder, items) {
   lines.push('| Data | Título | Projeto | Canais |');
   lines.push('| --- | --- | --- | --- |');
   for (const item of items) {
-    const title = escapePipes(item.titulo) + (item.exemplo ? ' (exemplo)' : '');
+    const title = escapePipes(item.titulo);
     const titleCell = `[${title}](./${item.filename})`;
     const projeto = escapePipes(item.projeto);
     const canais = formatChannels(item.links);

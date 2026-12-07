@@ -4,6 +4,4 @@
 
 Índice gerado automaticamente a partir dos cabeçalhos das publicações desta pasta. Para atualizar, rode `npm run indices` na raiz do repositório.
 
-| Data | Título | Projeto | Canais |
-| --- | --- | --- | --- |
-| 2026-10-15 | [Exemplo de página do site pessoal — não é uma publicação real (exemplo)](./2026-10-15-exemplo-pagina.md) | exemplo | — |
+_Nenhuma publicação nesta pasta._
