@@ -1,3 +1,17 @@
+---
+titulo: Trabalhar junto com a IA rende muito. Mas quem define até onde esse trabalho vai tem que ser a gente.
+tipo: post
+projeto: Ikarus
+data: 2026-11-26
+links:
+  linkedin: https://www.linkedin.com/feed/update/urn:li:activity:7531729895761190912/
+  medium:
+  instagram:
+  github:
+  a-nevasca:
+  site:
+---
+
 # Trabalhar junto com a IA rende muito. Mas quem define até onde esse trabalho vai tem que ser a gente.
 
 2026-11-26 · [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7531729895761190912/)

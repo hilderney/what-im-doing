@@ -1,3 +1,17 @@
+---
+titulo: Mais uma melhoria por aqui. Na verdade, várias 🤣. Mas, como quase tudo nesse projeto, são mudanças pequenas.
+tipo: post
+projeto: 
+data: 2026-11-30
+links:
+  linkedin: https://www.linkedin.com/feed/update/urn:li:activity:7533183598951305216/
+  medium:
+  instagram:
+  github:
+  a-nevasca:
+  site:
+---
+
 # Mais uma melhoria por aqui. Na verdade, várias 🤣. Mas, como quase tudo nesse projeto, são mudanças pequenas.
 
 2026-11-30 · [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7533183598951305216/)

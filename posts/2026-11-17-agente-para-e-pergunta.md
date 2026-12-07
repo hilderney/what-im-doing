@@ -1,3 +1,17 @@
+---
+titulo: Já passou pela situação que seu agente para e pergunta uma coisa, te dando opções e sentiu raíva?
+tipo: post
+projeto: 
+data: 2026-11-17
+links:
+  linkedin: https://www.linkedin.com/feed/update/urn:li:activity:7528468408988753920/
+  medium:
+  instagram:
+  github:
+  a-nevasca:
+  site:
+---
+
 # Já passou pela situação que seu agente para e pergunta uma coisa, te dando opções e sentiu raíva?
 
 2026-11-17 · [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7528468408988753920/)

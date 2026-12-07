@@ -1,3 +1,17 @@
+---
+titulo: Saber usar IA virou o mínimo. A pergunta agora é o que vc consegue construir com ela.
+tipo: post
+projeto: 
+data: 2026-11-24
+links:
+  linkedin: https://www.linkedin.com/feed/update/urn:li:activity:7531005121636331520/
+  medium:
+  instagram:
+  github:
+  a-nevasca:
+  site:
+---
+
 # Saber usar IA virou o mínimo. A pergunta agora é o que vc consegue construir com ela.
 
 2026-11-24 · [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7531005121636331520/)

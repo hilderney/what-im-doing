@@ -1,3 +1,17 @@
+---
+titulo: Aí mais um detalhe que passa desapercebido nas "Soft Skills"... em aspas porque eu considero talvez a Habilidade mais dura que alguém pode ter.
+tipo: post
+projeto: 
+data: 2026-12-02
+links:
+  linkedin: https://www.linkedin.com/feed/update/urn:li:activity:7533863759350607873/
+  medium:
+  instagram:
+  github:
+  a-nevasca:
+  site:
+---
+
 # Aí mais um detalhe que passa desapercebido nas "Soft Skills"... em aspas porque eu considero talvez a Habilidade mais dura que alguém pode ter.
 
 2026-12-02 · [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7533863759350607873/)

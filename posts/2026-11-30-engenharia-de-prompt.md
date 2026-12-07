@@ -1,3 +1,17 @@
+---
+titulo: Engenharia de prompt não é aprender a pedir coisas melhores para uma IA. É aprender a estruturar um processo para que a IA produza algo útil, dentro de critérios, limites e responsabilidades bem definidos.
+tipo: post
+projeto: 
+data: 2026-11-30
+links:
+  linkedin: https://www.linkedin.com/feed/update/urn:li:activity:7533318960478392320/
+  medium:
+  instagram:
+  github:
+  a-nevasca:
+  site:
+---
+
 # Engenharia de prompt não é aprender a pedir coisas melhores para uma IA. É aprender a estruturar um processo para que a IA produza algo útil, dentro de critérios, limites e responsabilidades bem definidos.
 
 2026-11-30 · [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7533318960478392320/)

@@ -1,3 +1,17 @@
+---
+titulo: Antes eram as macros, depois os scripts, depois veio, Power BI, agora são LLms com harness e tools...
+tipo: post
+projeto: 
+data: 2026-11-13
+links:
+  linkedin: https://www.linkedin.com/feed/update/urn:li:activity:7527137019123163137/
+  medium:
+  instagram:
+  github:
+  a-nevasca:
+  site:
+---
+
 # Antes eram as macros, depois os scripts, depois veio, Power BI, agora são LLms com harness e tools...
 
 2026-11-13 · [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7527137019123163137/)

@@ -31,7 +31,8 @@ const FOLDER_TITLE = {
   'site-pessoal': 'Site pessoal',
 };
 
-const REQUIRED = ['titulo', 'tipo', 'projeto', 'data'];
+// projeto may be empty when the publication is not tied to a clear project.
+const REQUIRED = ['titulo', 'tipo', 'data'];
 const DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
 const FILENAME_RE = /^(\d{4}-\d{2}-\d{2})-[a-z0-9]+(?:-[a-z0-9]+)*\.md$/;
 

@@ -1,3 +1,17 @@
+---
+titulo: Projeto com agentes começa antes do código.
+tipo: post
+projeto: Devotio
+data: 2026-11-10
+links:
+  linkedin: https://www.linkedin.com/feed/update/urn:li:activity:7525931642104852480/
+  medium:
+  instagram:
+  github:
+  a-nevasca:
+  site:
+---
+
 # Projeto com agentes começa antes do código.
 
 2026-11-10 · [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7525931642104852480/)

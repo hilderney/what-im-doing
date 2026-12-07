@@ -1,3 +1,17 @@
+---
+titulo: Olha o que a agilidade necessária pra lidar com muitos projetos pequenos está m ensinando é...
+tipo: post
+projeto: 
+data: 2026-11-25
+links:
+  linkedin: https://www.linkedin.com/feed/update/urn:li:activity:7531493203108241409/
+  medium:
+  instagram:
+  github:
+  a-nevasca:
+  site:
+---
+
 # Olha o que a agilidade necessária pra lidar com muitos projetos pequenos está m ensinando é...
 
 2026-11-25 · [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7531493203108241409/)

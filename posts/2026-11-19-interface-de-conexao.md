@@ -1,3 +1,17 @@
+---
+titulo: Nos meus projetos, a parte que depende de outros de fora fica sempre atrás de uma interface de conexão.
+tipo: post
+projeto: 
+data: 2026-11-19
+links:
+  linkedin: https://www.linkedin.com/feed/update/urn:li:activity:7529193155452309504/
+  medium:
+  instagram:
+  github:
+  a-nevasca:
+  site:
+---
+
 # Nos meus projetos, a parte que depende de outros de fora fica sempre atrás de uma interface de conexão.
 
 2026-11-19 · [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7529193155452309504/)
