@@ -48,3 +48,23 @@
 | 2026-10-19 | [Esses dias atrás teve uma postagem da empresa onde trabalho a Pitang tinha uma pergunta que ficou martelando na minha cabeça:](./2026-10-19-se-a-ia-devolvesse-10-horas.md) |  | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7518087478885642240/) |
 | 2026-10-19 | [Esses dias fiquei pensando numa ideia que o Erick Wendel, coordenador da pós em Engenharia de IA Aplicada da UNIPDS: código virou commodity. Difícil discordar. Com IA, escrever código ficou rápido e barato.](./2026-10-19-codigo-virou-commodity.md) |  | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7517917989619523585/) |
 | 2026-10-16 | [Repost](./2026-10-16-repost-pitang-milos-doc.md) |  | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7516958859450687488/) |
+| 2026-10-16 | [Parecer pronto e estar pronto são coisas diferentes.](./2026-10-16-parecer-pronto-e-estar-pronto.md) |  | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7516937994390446080/) |
+| 2026-10-12 | [Repost](./2026-10-12-repost-autcraft-minecraft.md) |  | — |
+| 2026-10-08 | [Ikarus, meu shmup em Three.js, a IA não começa pelo código.](./2026-10-08-ikarus-ia-nao-comeca-pelo-codigo.md) |  | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7514104442061938689/) |
+| 2026-10-07 | [Repost](./2026-10-07-repost-rag-vs-jev.md) |  | — |
+| 2026-10-06 | [No dia a dia de quem constrói com agentes, “memória” costuma virar atalho: snippet, embedding, trecho de chat antigo. O problema não é lembrar demais — é lembrar errado.](./2026-10-06-memoria-agentes-documentacao-viva.md) |  | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7513302493666189312/) |
+| 2026-09-29 | [Trabalho há muitos anos alocado em cliente externo. E essa é a realidade de muita gente que trabalha com tecnologia.](./2026-09-29-cliente-externo-digit-pitang.md) |  | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7510716350018027520/) |
+| 2026-09-12 | [Pra quem quer tirar aquele projeto do papel e de quebra adentrar no mundo de IA sem maluquices e com embasamento dá uma olhada com carinho nisso aqui.](./2026-09-12-projeto-do-papel-live-klaus.md) |  | — |
+| 2026-09-12 | [Se a IA devolvesse 10 horas da sua semana, o que você faria com elas?](./2026-09-12-ia-devolvesse-10-horas-liferay.md) |  | — |
+| 2026-08-27 | [Kit mais que especial da UNIPDS...](./2026-08-27-kit-unipds.md) |  | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7498752926568308736/) |
+| 2026-08-17 | [Repost](./2026-08-17-repost-estrutura-repo-claude-code.md) |  | — |
+| 2026-08-07 | [Sugiro a todos que gostam, usam ou odeiam IA a ouvirem.](./2026-08-07-sugiro-ouvirem-sobre-ia.md) |  | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7491485055807066113/) |
+| 2026-07-26 | [Repost](./2026-07-26-repost-diagrama-proxy-reverso.md) |  | — |
+| 2026-07-15 | [Se não deu certo é porque ainda tem formas diferentes de fazer!](./2026-07-15-formas-diferentes-de-fazer.md) |  | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7483163664968110080/) |
+| 2026-07-05 | [Repost](./2026-07-05-repost-sindrome-do-impostor.md) |  | — |
+| 2026-07-05 | [Repost](./2026-07-05-repost-enigma-kids.md) |  | — |
+| 2026-07-05 | [Repost](./2026-07-05-repost-anthropic-advisor.md) |  | — |
+| 2026-06-25 | [Excited to join @CertificatesDev Angular Free Weekend!🎉](./2026-06-25-angular-free-weekend.md) |  | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7475927904649007106/) |
+| 2026-06-19 | [Repost](./2026-06-19-repost-ai-can-write-code.md) |  | — |
+| 2026-06-12 | [I am attending the largest #ReactJS conference remotely. You may get a limited free ticket (50% of talks, no workshops) and join me by clicking this badge.](./2026-06-12-reactjs-conference-remoto.md) |  | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7471238267133325312/) |
+| 2026-06-12 | [Não foi ontem que lançaram a versão 17???](./2026-06-12-angular-versao-17.md) |  | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7471236909315452928/) |
