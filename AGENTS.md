@@ -6,7 +6,8 @@ Ordem de leitura: este arquivo, depois o `README.md` da raiz se ainda não tiver
 
 ## Regras
 
-- Uma publicação é um único arquivo `.md` na pasta que corresponde ao tipo: `posts/`, `artigos/`, `editoriais/` ou `site-pessoal/`.
+- Os posts do LinkedIn ficam na raiz do repositório como `.md` simples: o texto do post e o link, sem front matter. Eles são indexados à mão na seção `## Índice` do `README.md` da raiz. O script de índices não lê a raiz.
+- As pastas por tipo (`posts/`, `artigos/`, `editoriais/`, `site-pessoal/`) continuam valendo para as demais publicações. Ali, uma publicação é um único arquivo `.md` com cabeçalho YAML.
 - O nome do arquivo segue `YYYY-MM-DD-slug.md`. A data do nome é a mesma do campo `data`.
 - O cabeçalho YAML é obrigatório e leva `titulo`, `tipo`, `projeto`, `data` e o mapa `links` (linkedin, medium, instagram, github, a-nevasca, site). Links vazios são permitidos. O `tipo` deve corresponder à pasta (`post`, `artigo`, `editorial`, `site-pessoal`).
 - Não invente publicações reais. Arquivos de demonstração usam `exemplo: true`.
