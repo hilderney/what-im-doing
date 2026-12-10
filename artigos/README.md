@@ -6,4 +6,5 @@
 
 | Data | Título | Projeto | Canais |
 | --- | --- | --- | --- |
+| 2026-12-23 | [Quando uma hora sobra, de quem ela é?](./2026-12-23-quando-uma-hora-sobra-de-quem-ela-e.md) |  | — |
 | 2026-11-04 | [Um Alien, o Pão e a Inteligência Artificial.](./2026-11-04-um-alien-o-pao-e-a-ia.md) |  | — |
